@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Only export the addons/ folder when downloaded via the Godot Asset Library
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/README.md export-ignore
+/LICENSE export-ignore
+/icon.png export-ignore
+/preview_1280x720.png export-ignore

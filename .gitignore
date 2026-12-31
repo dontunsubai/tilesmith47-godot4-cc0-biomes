@@ -1,0 +1,7 @@
+# Godot 4 cache & temporary files
+.godot/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
